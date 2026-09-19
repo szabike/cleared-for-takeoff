@@ -1,0 +1,29 @@
+# Installed dependencies and local runtimes
+node_modules/
+/tools/python37/
+/tools/python37.zip
+
+# Extracted game tuning and generated mod packages
+/reference/
+/build/
+/downloads/
+
+# Local diagnostics and one-time migration utilities
+/tools/make-probe.cjs
+/tools/rebrand-local.cjs
+/tools/verify-rename-local.cjs
+
+# Python and editor cache files
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+*.log
+
+# Machine-local configuration
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store

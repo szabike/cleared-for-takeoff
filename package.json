@@ -1,0 +1,16 @@
+{
+  "name": "cleared-for-takeoff-pilot-career",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cleared for Takeoff — Pilot Career for The Sims 4, by szabike",
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "validate": "node tools/validate.cjs"
+  },
+  "dependencies": {
+    "@s4tk/hashing": "0.2.1",
+    "@s4tk/models": "0.6.14",
+    "@s4tk/xml-dom": "0.2.6"
+  },
+  "author": "szabike"
+}
