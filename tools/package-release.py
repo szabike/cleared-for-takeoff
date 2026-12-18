@@ -5,6 +5,7 @@ from pathlib import Path
 import zipfile
 
 root = Path(__file__).resolve().parent.parent
+version = json.loads((root / 'package.json').read_text(encoding='utf-8'))['version']
 output = root / 'downloads'
 output.mkdir(exist_ok=True)
 report = json.loads((root / 'build/validation.json').read_text(encoding='utf-8'))
@@ -24,7 +25,7 @@ source += [('tools/' + f, 'tools/' + f) for f in [
     'package-script.py', 'validate.cjs', 'test-injector.py', 'guide.cjs',
     'package-release.py', 'package-curseforge.py']]
 for label, files in [('Player', player), ('Source', source)]:
-    target = output / ('ClearedForTakeoff_PilotCareer_0.1.0_' + label + '.zip')
+    target = output / ('ClearedForTakeoff_PilotCareer_' + version + '_' + label + '.zip')
     with zipfile.ZipFile(str(target), 'w', zipfile.ZIP_DEFLATED) as archive:
         for src, dest in files:
             archive.write(str(root / src), dest.replace('\\', '/'))
